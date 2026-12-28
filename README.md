@@ -1,29 +1,25 @@
 <p>
 <a href="https://zaidbinshams.pages.dev"><picture><source
-  media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/header-phone-dark.svg"><source
-  media="(max-width: 600px)" srcset="images/header-phone-light.svg"><source
-  media="(prefers-color-scheme: dark)" srcset="images/header-wide-dark.svg"><img
-  src="images/header-wide-light.svg" alt="Hey, I'm Zaid! Computer science student at VIT-AP until June 2027. Building web apps and AI tools until then. And probably after."></picture></a>
+  media="(max-width: 600px)" srcset="images/header-phone.svg"><source
+  media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg"><img
+  src="images/header-light.svg" alt="Hey, I'm Zaid! Computer science student at VIT-AP until June 2027. Building web apps and AI tools until then. And probably after."></picture></a>
 </p>
 
 ### Things I've made
 
 <p>
 <a href="https://gitfamiliar.pages.dev"><picture><source
-  media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/git-familiar-phone-dark.svg"><source
-  media="(max-width: 600px)" srcset="images/git-familiar-phone-light.svg"><source
-  media="(prefers-color-scheme: dark)" srcset="images/git-familiar-wide-dark.svg"><img
-  src="images/git-familiar-wide-light.svg" alt="Git Familiar: for repos with hundreds of files and no explanation. Ask a question, get the exact lines."></picture></a>
+  media="(max-width: 600px)" srcset="images/git-familiar-phone.svg"><source
+  media="(prefers-color-scheme: dark)" srcset="images/git-familiar-dark.svg"><img
+  src="images/git-familiar-light.svg" alt="Git Familiar: for repos with hundreds of files and no explanation. Ask a question, get the exact lines."></picture></a>
 <a href="https://jobviously.pages.dev"><picture><source
-  media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/jobviously-phone-dark.svg"><source
-  media="(max-width: 600px)" srcset="images/jobviously-phone-light.svg"><source
-  media="(prefers-color-scheme: dark)" srcset="images/jobviously-wide-dark.svg"><img
-  src="images/jobviously-wide-light.svg" alt="Jobviously: for when every job wants a slightly different resume. It rewords yours, but never invents."></picture></a>
+  media="(max-width: 600px)" srcset="images/jobviously-phone.svg"><source
+  media="(prefers-color-scheme: dark)" srcset="images/jobviously-dark.svg"><img
+  src="images/jobviously-light.svg" alt="Jobviously: for when every job wants a slightly different resume. It rewords yours, but never invents."></picture></a>
 <a href="https://deleteyourgithub.pages.dev"><picture><source
-  media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/delete-your-github-phone-dark.svg"><source
-  media="(max-width: 600px)" srcset="images/delete-your-github-phone-light.svg"><source
-  media="(prefers-color-scheme: dark)" srcset="images/delete-your-github-wide-dark.svg"><img
-  src="images/delete-your-github-wide-light.svg" alt="Delete Your GitHub: for when your friends are too polite about your profile."></picture></a>
+  media="(max-width: 600px)" srcset="images/delete-your-github-phone.svg"><source
+  media="(prefers-color-scheme: dark)" srcset="images/delete-your-github-dark.svg"><img
+  src="images/delete-your-github-light.svg" alt="Delete Your GitHub: for when your friends are too polite about your profile."></picture></a>
 </p>
 
 <p>
